@@ -45,3 +45,5 @@ Open index.html in any modern browser. No server needed.
 To host it free on GitHub Pages: in the repo, go to Settings, then Pages, choose the main branch and the root folder, and save. Your game will be live at https://<your-username>.github.io/<repo-name>/.
 
 To play on an iPhone like an app: open the Pages link in Safari, tap Share, then Add to Home Screen.
+
+copyright 2026 bleachpop pharmacy
